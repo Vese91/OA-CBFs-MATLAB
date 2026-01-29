@@ -272,6 +272,8 @@ v = kin_par(3)*sin(theta(idx));
 % Plot arrows
 quiver(x(idx), y(idx), u, v, 0, 'LineWidth', 2, 'MaxHeadSize', 1, 'Color', 'r');
 
-
+% Save 
+pose_list = [trj_list, theta_list];
+%save('traj_multiobs_oldpot.mat','pose_list')  % uncomment this to save data for plot
 
 

@@ -21,6 +21,12 @@ Optimization Toolbox: to use "fmincon".
 
 Robotics Systems Toolbox: to use "controllerPurePursuit" and "rateControl".
 
+# Usage 
+1) Open and launch "traj_multiobs_newpot.m" and uncomment the last row to save a .mat file with trajectory data.
+2) Do the same thing with "traj_multiobs_oldpot.m" and "traj_multiobs_superquad.m".
+3) Open and launch "traj_multiobs_pics.m" to get the picture below.
+
+
 # Simulated Scenario
 Obstacles are assumed to be circular and static. The reference trajectory is sinusoidal. 
 
